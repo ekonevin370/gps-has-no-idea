@@ -7,8 +7,8 @@ Writes one joke line, spoken by a GPS unit to a lost driver, to
 import os
 
 LINE = (
-    "In 200 metres, turn left into the unknown \u2014 I stopped "
-    "pretending I know where we are three exits ago."
+    "In 500 metres, turn right. Not because it's correct \u2014 "
+    "I just have a really good feeling about this one."
 )
 
 
